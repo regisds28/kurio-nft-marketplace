@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Kurio — marketplace de NFTs (desafio frontend) com React, TanStack, MSW e Socket.IO",
+  "description": "Kurio — marketplace de NFTs com React, TanStack, MSW e Socket.IO",
   "engines": {
     "node": ">=20.19"
   },

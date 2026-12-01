@@ -19,6 +19,6 @@ export const handlers = [
   ...walletHandlers,
   ...editorialHandlers,
   http.all('/api/*', () =>
-    HttpResponse.json<ApiErrorBody>({ error: { code: 'not_found', message: 'Rota da API não encontrada.' } }, { status: 404 }),
+    HttpResponse.json<ApiErrorBody>({ error: { code: 'nft/not_found', message: 'Rota da API não encontrada.' } }, { status: 404 }),
   ),
 ]

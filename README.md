@@ -1,4 +1,4 @@
-# Kurio — Marketplace de NFTs (desafio frontend)
+# Kurio — Marketplace de NFTs
 
 SPA em **React 19 + TypeScript** que implementa o fluxo completo de um marketplace de NFTs: catálogo, detalhe, carrinho, pagamento com carteira simulada, confirmação, login/cadastro, perfil e carteiras — contra uma **API REST e um servidor Socket.IO simulados na camada de rede com MSW**.
 
@@ -54,7 +54,8 @@ Se o Playwright não encontrar o Chromium, instale-o (`npx playwright install ch
 
 | Usuário | E-mail | Senha | Observações |
 |---|---|---|---|
-| Regis Paiva | `regispaiva@kurio.test` | `Kurio#2026` | Carrinho semeado (3 itens, total 26.846 ETH), carteira principal e reserva, 2 favoritos |
+| Nova Sato | `nova@kurio.test` | `Kurio#2026` | Carrinho semeado (3 itens, total 26.846 ETH), carteira principal e reserva, 2 favoritos |
+| Rafael M. | `rafael@kurio.test` | `Kurio#2026` | Carrinho e favoritos vazios — serve para conferir o isolamento entre usuários |
 
 Na tela de login, o botão **Preencher** insere as credenciais de Nova. Cupons: `KURIO10` (10 %), `BEMVINDO5` (5 %), `EXPIRED20` (expirado). CPF válido para o pagamento: `529.982.247-25`.
 
